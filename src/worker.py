@@ -139,7 +139,7 @@ def _server_info():
         },
         "description": (
             "TopYappers MCP Server - discover viral content, trending songs, "
-            "and influencers across TikTok, Instagram, YouTube, and Twitch."
+            "and influencers across TikTok, Instagram, YouTube, Twitch, and Facebook."
         ),
         "tools": len(TOOLS),
     })
